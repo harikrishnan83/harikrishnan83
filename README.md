@@ -41,6 +41,12 @@
 <!-- YOUTUBE-VIDEOS-START -->
 ## Latest Videos from Intent Driven Dev
 
+📺 **[Safely Run Any AI Coding Agent Locally with nono](https://www.youtube.com/watch?v=0aVorgAjrYo)** (October 31, 2026)
+   AI coding agents should not have unrestricted access to your resources such as filesystem, command execution, and network. Here is a quick guide to...
+
+📺 **[Spec Driven Development with OpenSpec and OpenCode using Intent-Driven Template #opencode #openspec](https://www.youtube.com/watch?v=o1w3V3DElV4)** (October 04, 2026)
+   Complete walkthrough of Intent-Driven Template, a customised OpenSpec setup for spec driven development with specs, Architecture Decision Records...
+
 📺 **[TDD Reward Hacking: Why Your Coding Agent is Cheating](https://www.youtube.com/watch?v=M5kZzC8_xCE)** (August 23, 2026)
    Most engineers think prompting an AI to "use strict TDD" magically guarantees clean, decoupled architecture. It doesn't. Left to its own devices, a...
 
@@ -49,12 +55,6 @@
 
 📺 **[Spec-Driven Development Multi-Model Adversarial Authoring and Glossary with OpenCode and OpenSpec](https://www.youtube.com/watch?v=2V78VVJ1sa0)** (June 27, 2026)
    Spec-Driven Development with OpenSpec and OpenCode: Multi-model adversarial authoring of Specifications with one sub-agent authoring, another...
-
-📺 **[Product Backlog integration with Spec-Driven Development using Linear and OpenSpec](https://www.youtube.com/watch?v=rueiUBXVR9Y)** (May 29, 2026)
-   This video covers integrating your product backlog with spec-driven development workflow to allow picking up issues or tasks from your backlog while...
-
-📺 **[Spec-Driven Development with OpenCode and OpenSpec](https://www.youtube.com/watch?v=M3dp9u1wZes)** (May 10, 2026)
-   OpenCode + OpenSpec for Spec-Driven Development with skills for git commit discipline, interviewing during proposal creation, C4 Diagrams during...
 
 [View all videos](https://www.youtube.com/playlist?list=PLPK-HeXEV3yB8Nghu1qFgPHd2XvaJhSR_)
 <!-- YOUTUBE-VIDEOS-END -->
