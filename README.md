@@ -41,6 +41,9 @@
 <!-- YOUTUBE-VIDEOS-START -->
 ## Latest Videos from Intent Driven Dev
 
+📺 **[Intent Driven Template 2.0: SDD with OpenSpec 2.1, OpenCode 2.0, Copilot, Claude Code  and Codex CLI](https://www.youtube.com/watch?v=dD29U0H67tk)** (November 22, 2026)
+   Changes in OpenSpec 2.1 and the corresponding upgrades in Intent-Driven Template to support multiple coding agents. Intent-Driven Template 2.0...
+
 📺 **[Safely Run Any AI Coding Agent Locally with nono](https://www.youtube.com/watch?v=0aVorgAjrYo)** (October 31, 2026)
    AI coding agents should not have unrestricted access to your resources such as filesystem, command execution, and network. Here is a quick guide to...
 
@@ -52,9 +55,6 @@
 
 📺 **[Spec-As-Source Spec-Driven Development with OpenSpec #specdrivendevelopment #bdd #vibecoding](https://www.youtube.com/watch?v=xoPjF-Z2Qgw)** (July 16, 2026)
    Spec-Driven Development using Behavior-Driven Development techniques to keep the implementation aligned with our intent and establish the...
-
-📺 **[Spec-Driven Development Multi-Model Adversarial Authoring and Glossary with OpenCode and OpenSpec](https://www.youtube.com/watch?v=2V78VVJ1sa0)** (June 27, 2026)
-   Spec-Driven Development with OpenSpec and OpenCode: Multi-model adversarial authoring of Specifications with one sub-agent authoring, another...
 
 [View all videos](https://www.youtube.com/playlist?list=PLPK-HeXEV3yB8Nghu1qFgPHd2XvaJhSR_)
 <!-- YOUTUBE-VIDEOS-END -->
