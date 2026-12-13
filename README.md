@@ -41,6 +41,9 @@
 <!-- YOUTUBE-VIDEOS-START -->
 ## Latest Videos from Intent Driven Dev
 
+📺 **[New Chapters: Multi-Repo Spec-Driven Development, Integrating with Project Board, Reusable Workflow](https://www.youtube.com/watch?v=OnyppfX3z1s)** (December 13, 2026)
+   📢 New Chapter Alert! Two new chapters of my book, “Spec-Driven Development: Engineering with Intent”, dropped today on ManningPublications MEAP!...
+
 📺 **[Intent Driven Template 2.0: SDD with OpenSpec 2.1, OpenCode 2.0, Copilot, Claude Code  and Codex CLI](https://www.youtube.com/watch?v=dD29U0H67tk)** (November 22, 2026)
    Changes in OpenSpec 2.1 and the corresponding upgrades in Intent-Driven Template to support multiple coding agents. Intent-Driven Template 2.0...
 
@@ -52,9 +55,6 @@
 
 📺 **[TDD Reward Hacking: Why Your Coding Agent is Cheating](https://www.youtube.com/watch?v=M5kZzC8_xCE)** (August 23, 2026)
    Most engineers think prompting an AI to "use strict TDD" magically guarantees clean, decoupled architecture. It doesn't. Left to its own devices, a...
-
-📺 **[Spec-As-Source Spec-Driven Development with OpenSpec #specdrivendevelopment #bdd #vibecoding](https://www.youtube.com/watch?v=xoPjF-Z2Qgw)** (July 16, 2026)
-   Spec-Driven Development using Behavior-Driven Development techniques to keep the implementation aligned with our intent and establish the...
 
 [View all videos](https://www.youtube.com/playlist?list=PLPK-HeXEV3yB8Nghu1qFgPHd2XvaJhSR_)
 <!-- YOUTUBE-VIDEOS-END -->
